@@ -1,0 +1,1 @@
+ libp620_gtest_main.a libp620_mode1_60_to_105.a libp620_gtest.a -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

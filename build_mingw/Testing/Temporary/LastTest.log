@@ -1,0 +1,253 @@
+Start testing: May 12 05:30 中国标准时间
+----------------------------------------------------------
+1/7 Testing: p620_mode1_tests
+1/7 Test: p620_mode1_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_mode1_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_mode1_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from P620PropagationMode1Test
+[ RUN      ] P620PropagationMode1Test.PrecomputationMatchesSection3Equations20To30
+[       OK ] P620PropagationMode1Test.PrecomputationMatchesSection3Equations20To30 (0 ms)
+[ RUN      ] P620PropagationMode1Test.IterationComputesL5AndL6Independently
+[       OK ] P620PropagationMode1Test.IterationComputesL5AndL6Independently (0 ms)
+[ RUN      ] P620PropagationMode1Test.SolverUsesOneKilometreStepAndStopsWhenThresholdsAreMet
+[       OK ] P620PropagationMode1Test.SolverUsesOneKilometreStepAndStopsWhenThresholdsAreMet (0 ms)
+[ RUN      ] P620PropagationMode1Test.SolverStopsAtDistanceLimitWhenThresholdsRemainUnmet
+[       OK ] P620PropagationMode1Test.SolverStopsAtDistanceLimitWhenThresholdsRemainUnmet (0 ms)
+[ RUN      ] P620PropagationMode1Test.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds
+[       OK ] P620PropagationMode1Test.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds (0 ms)
+[ RUN      ] P620PropagationMode1Test.ExtremeTimePercentagesRemainFiniteAtApplicabilityBounds
+[       OK ] P620PropagationMode1Test.ExtremeTimePercentagesRemainFiniteAtApplicabilityBounds (0 ms)
+[ RUN      ] P620PropagationMode1Test.DistanceOutputsRemainInKilometresAndMonotonic
+[       OK ] P620PropagationMode1Test.DistanceOutputsRemainInKilometresAndMonotonic (0 ms)
+[----------] 7 tests from P620PropagationMode1Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 7 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"p620_mode1_tests" end time: May 12 05:30 中国标准时间
+"p620_mode1_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/7 Testing: p620_mode2_tests
+2/7 Test: p620_mode2_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_mode2_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_mode2_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from P620RainScatterMode2Test
+[ RUN      ] P620RainScatterMode2Test.FormulaTermsMatchReferenceCaseForEquations52To77
+[       OK ] P620RainScatterMode2Test.FormulaTermsMatchReferenceCaseForEquations52To77 (0 ms)
+[ RUN      ] P620RainScatterMode2Test.SolverUsesOneKilometreMainIterationStep
+[       OK ] P620RainScatterMode2Test.SolverUsesOneKilometreMainIterationStep (0 ms)
+[ RUN      ] P620RainScatterMode2Test.SolverTerminatesByLossThresholdForReferenceScenario
+[       OK ] P620RainScatterMode2Test.SolverTerminatesByLossThresholdForReferenceScenario (0 ms)
+[ RUN      ] P620RainScatterMode2Test.SolverTerminatesByDminWhenLossThresholdNeverCrosses
+[       OK ] P620RainScatterMode2Test.SolverTerminatesByDminWhenLossThresholdNeverCrosses (1 ms)
+[ RUN      ] P620RainScatterMode2Test.AuxiliaryContourSupportsMultipleAzimuths
+[       OK ] P620RainScatterMode2Test.AuxiliaryContourSupportsMultipleAzimuths (1 ms)
+[ RUN      ] P620RainScatterMode2Test.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds
+[       OK ] P620RainScatterMode2Test.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds (0 ms)
+[ RUN      ] P620RainScatterMode2Test.ExtremeTimePercentagesDoNotChangeFormulaStability
+[       OK ] P620RainScatterMode2Test.ExtremeTimePercentagesDoNotChangeFormulaStability (0 ms)
+[ RUN      ] P620RainScatterMode2Test.DistancesRemainInKilometresAcrossOutputs
+[       OK ] P620RainScatterMode2Test.DistancesRemainInKilometresAcrossOutputs (0 ms)
+[----------] 8 tests from P620RainScatterMode2Test (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (2 ms total)
+[  PASSED  ] 8 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"p620_mode2_tests" end time: May 12 05:30 中国标准时间
+"p620_mode2_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/7 Testing: p620_mode1_low_band_tests
+3/7 Test: p620_mode1_low_band_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_mode1_low_band_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_mode1_low_band_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 7 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 7 tests from P620PropagationMode1LowBandTest
+[ RUN      ] P620PropagationMode1LowBandTest.L1AndInlandLossMatchEquations14To16
+[       OK ] P620PropagationMode1LowBandTest.L1AndInlandLossMatchEquations14To16 (0 ms)
+[ RUN      ] P620PropagationMode1LowBandTest.ColdAndWarmSeaLossesAreDistinctAndExplicit
+[       OK ] P620PropagationMode1LowBandTest.ColdAndWarmSeaLossesAreDistinctAndExplicit (0 ms)
+[ RUN      ] P620PropagationMode1LowBandTest.LandSeaInterpolationMatchesEquation18
+[       OK ] P620PropagationMode1LowBandTest.LandSeaInterpolationMatchesEquation18 (0 ms)
+[ RUN      ] P620PropagationMode1LowBandTest.SolverUsesInputStepAndStopsAtThreshold
+[       OK ] P620PropagationMode1LowBandTest.SolverUsesInputStepAndStopsAtThreshold (0 ms)
+[ RUN      ] P620PropagationMode1LowBandTest.SolverStopsAtDistanceLimitWhenThresholdRemainsUnmet
+[       OK ] P620PropagationMode1LowBandTest.SolverStopsAtDistanceLimitWhenThresholdRemainsUnmet (0 ms)
+[ RUN      ] P620PropagationMode1LowBandTest.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds
+[       OK ] P620PropagationMode1LowBandTest.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds (0 ms)
+[ RUN      ] P620PropagationMode1LowBandTest.ExtremeTimePercentagesRemainFiniteAtApplicabilityBounds
+[       OK ] P620PropagationMode1LowBandTest.ExtremeTimePercentagesRemainFiniteAtApplicabilityBounds (0 ms)
+[----------] 7 tests from P620PropagationMode1LowBandTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 7 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 7 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"p620_mode1_low_band_tests" end time: May 12 05:30 中国标准时间
+"p620_mode1_low_band_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/7 Testing: p620_mode1_60_to_105_tests
+4/7 Test: p620_mode1_60_to_105_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_mode1_60_to_105_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_mode1_60_to_105_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 8 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 8 tests from P620PropagationMode1_60To105Test
+[ RUN      ] P620PropagationMode1_60To105Test.AbsorptionMatchesEquations43To45
+[       OK ] P620PropagationMode1_60To105Test.AbsorptionMatchesEquations43To45 (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.PrecomputationMatchesEquations46And47
+[       OK ] P620PropagationMode1_60To105Test.PrecomputationMatchesEquations46And47 (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.IterationMatchesEquations48And49
+[       OK ] P620PropagationMode1_60To105Test.IterationMatchesEquations48And49 (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.MainContourSolverUsesOneKilometreStepAndStopsAtThreshold
+[       OK ] P620PropagationMode1_60To105Test.MainContourSolverUsesOneKilometreStepAndStopsAtThreshold (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.AuxiliaryContourStopsAtD1LimitWhenThresholdIsNotMet
+[       OK ] P620PropagationMode1_60To105Test.AuxiliaryContourStopsAtD1LimitWhenThresholdIsNotMet (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds
+[       OK ] P620PropagationMode1_60To105Test.ExtremeFrequenciesRemainFiniteAtApplicabilityBounds (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.ExtremeTimePercentagesRemainFiniteAtApplicabilityBounds
+[       OK ] P620PropagationMode1_60To105Test.ExtremeTimePercentagesRemainFiniteAtApplicabilityBounds (0 ms)
+[ RUN      ] P620PropagationMode1_60To105Test.DistanceOutputsRemainInKilometres
+[       OK ] P620PropagationMode1_60To105Test.DistanceOutputsRemainInKilometres (0 ms)
+[----------] 8 tests from P620PropagationMode1_60To105Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 8 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 8 tests.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"p620_mode1_60_to_105_tests" end time: May 12 05:30 中国标准时间
+"p620_mode1_60_to_105_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: p620_gis_tests
+5/7 Test: p620_gis_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_gis_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_gis_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from P620GisPathAnalysisTest
+[ RUN      ] P620GisPathAnalysisTest.GreatCircleSamplingReachesExpectedEndpoint
+[       OK ] P620GisPathAnalysisTest.GreatCircleSamplingReachesExpectedEndpoint (0 ms)
+[ RUN      ] P620GisPathAnalysisTest.LandSeaMetricsDistinguishDcDlmAndDtm
+[       OK ] P620GisPathAnalysisTest.LandSeaMetricsDistinguishDcDlmAndDtm (0 ms)
+[ RUN      ] P620GisPathAnalysisTest.TerrainShieldingDetectsPositiveHorizonAngle
+[       OK ] P620GisPathAnalysisTest.TerrainShieldingDetectsPositiveHorizonAngle (0 ms)
+[ RUN      ] P620GisPathAnalysisTest.NoCoastScenarioKeepsDcAtPathDistance
+[       OK ] P620GisPathAnalysisTest.NoCoastScenarioKeepsDcAtPathDistance (0 ms)
+[----------] 4 tests from P620GisPathAnalysisTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"p620_gis_tests" end time: May 12 05:30 中国标准时间
+"p620_gis_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: p620_coordination_contour_tests
+6/7 Test: p620_coordination_contour_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_coordination_contour_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_coordination_contour_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from P620CoordinationContourTest
+[ RUN      ] P620CoordinationContourTest.GeneratorSelectsMaximumOfMode1AndMode2
+[       OK ] P620CoordinationContourTest.GeneratorSelectsMaximumOfMode1AndMode2 (9 ms)
+[ RUN      ] P620CoordinationContourTest.PolygonBuilderClosesRingAndPreservesContinuity
+[       OK ] P620CoordinationContourTest.PolygonBuilderClosesRingAndPreservesContinuity (7 ms)
+[ RUN      ] P620CoordinationContourTest.GeoJsonExporterProducesQgisCompatiblePolygonFeature
+[       OK ] P620CoordinationContourTest.GeoJsonExporterProducesQgisCompatiblePolygonFeature (7 ms)
+[----------] 3 tests from P620CoordinationContourTest (24 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (24 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"p620_coordination_contour_tests" end time: May 12 05:30 中国标准时间
+"p620_coordination_contour_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/7 Testing: p620_itu_recommendation_data_tests
+7/7 Test: p620_itu_recommendation_data_tests
+Command: "C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw/p620_itu_recommendation_data_tests.exe"
+Directory: C:/Users/Peeta/Desktop/evaluation of coordination distances/build_mingw
+"p620_itu_recommendation_data_tests" start time: May 12 05:30 中国标准时间
+Output:
+----------------------------------------------------------
+Running main() from C:\Program Files\MATLAB\R2025b\sys\ros2\win64\ros2\src\gtest_vendor\src\gtest_main.cc
+[==========] Running 4 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 4 tests from P620ItuRecommendationDataTest
+[ RUN      ] P620ItuRecommendationDataTest.BilinearInterpolatorSupportsLatitudeLongitudeQueries
+[       OK ] P620ItuRecommendationDataTest.BilinearInterpolatorSupportsLatitudeLongitudeQueries (0 ms)
+[ RUN      ] P620ItuRecommendationDataTest.UnifiedProvidersShareCommonQueryStyleAndUnits
+[       OK ] P620ItuRecommendationDataTest.UnifiedProvidersShareCommonQueryStyleAndUnits (0 ms)
+[ RUN      ] P620ItuRecommendationDataTest.LongitudeWrapKeepsInterpolationRepeatable
+[       OK ] P620ItuRecommendationDataTest.LongitudeWrapKeepsInterpolationRepeatable (0 ms)
+[ RUN      ] P620ItuRecommendationDataTest.ThreadSafeCacheReusesLoadedGrids
+[       OK ] P620ItuRecommendationDataTest.ThreadSafeCacheReusesLoadedGrids (0 ms)
+[----------] 4 tests from P620ItuRecommendationDataTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 4 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 4 tests.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"p620_itu_recommendation_data_tests" end time: May 12 05:30 中国标准时间
+"p620_itu_recommendation_data_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 12 05:30 中国标准时间

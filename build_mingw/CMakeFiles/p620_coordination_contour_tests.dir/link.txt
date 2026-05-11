@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\p620_coordination_contour_tests.dir/objects.a
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc CMakeFiles\p620_coordination_contour_tests.dir/objects.a @CMakeFiles\p620_coordination_contour_tests.dir\objects1.rsp
+D:\PROGRA~1\Compiler\mingw64\bin\G__~1.EXE -Wl,--whole-archive CMakeFiles\p620_coordination_contour_tests.dir/objects.a -Wl,--no-whole-archive -o p620_coordination_contour_tests.exe -Wl,--out-implib,libp620_coordination_contour_tests.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\p620_coordination_contour_tests.dir\linkLibs.rsp

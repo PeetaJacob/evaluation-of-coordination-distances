@@ -1,0 +1,2 @@
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc libp620_itu_recommendation_data.a CMakeFiles/p620_itu_recommendation_data.dir/src/p620_itu_recommendation_data.cpp.obj
+D:\PROGRA~1\Compiler\mingw64\bin\ranlib.exe libp620_itu_recommendation_data.a

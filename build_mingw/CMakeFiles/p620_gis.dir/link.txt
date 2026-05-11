@@ -1,0 +1,2 @@
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc libp620_gis.a CMakeFiles/p620_gis.dir/src/p620_gis_path_analysis.cpp.obj
+D:\PROGRA~1\Compiler\mingw64\bin\ranlib.exe libp620_gis.a

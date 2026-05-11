@@ -1,0 +1,2 @@
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc libp620_mode1_low_band.a CMakeFiles/p620_mode1_low_band.dir/src/p620_propagation_mode_1_low_band.cpp.obj
+D:\PROGRA~1\Compiler\mingw64\bin\ranlib.exe libp620_mode1_low_band.a

@@ -1,0 +1,2 @@
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc libp620_coordination_contour.a CMakeFiles/p620_coordination_contour.dir/src/p620_coordination_contour.cpp.obj
+D:\PROGRA~1\Compiler\mingw64\bin\ranlib.exe libp620_coordination_contour.a

@@ -1,0 +1,2 @@
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc libp620_gtest.a "CMakeFiles/p620_gtest.dir/C_/Program_Files/MATLAB/R2025b/sys/ros2/win64/ros2/src/gtest_vendor/src/gtest-all.cc.obj"
+D:\PROGRA~1\Compiler\mingw64\bin\ranlib.exe libp620_gtest.a

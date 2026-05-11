@@ -1,0 +1,2 @@
+D:\PROGRA~1\Compiler\mingw64\bin\ar.exe qc libp620_mode1_60_to_105.a CMakeFiles/p620_mode1_60_to_105.dir/src/p620_propagation_mode_1_60_to_105.cpp.obj
+D:\PROGRA~1\Compiler\mingw64\bin\ranlib.exe libp620_mode1_60_to_105.a

@@ -1,0 +1,8 @@
+p620_mode1_tests 3 0.00345787
+p620_mode2_tests 3 0.00400393
+p620_mode1_low_band_tests 3 0.00363047
+p620_mode1_60_to_105_tests 3 0.00536773
+p620_gis_tests 3 0.00366313
+p620_coordination_contour_tests 3 0.0137374
+p620_itu_recommendation_data_tests 3 0.00569233
+---
